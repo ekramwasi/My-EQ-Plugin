@@ -30,10 +30,10 @@ private:
     MyCustomEQAudioProcessor& audioProcessor;
     // 1. Declare the UI Components
     juce::ComboBox lowCutFreqBox;
-    juce::ToggleButton lowCutBtn{"Low Cut On"};
-    juce::ToggleButton band500Btn{"500Hz Band On"};
-    juce::ToggleButton band4000Btn{"4000Hz Band On"};
-    juce::ToggleButton band6500Btn{"6500Hz Band On"};
+    juce::TextButton lowCutBtn{"ON"};
+    juce::TextButton band500Btn{"ON"};
+    juce::TextButton band4000Btn{"ON"};
+    juce::TextButton band6500Btn{"ON"};
 
     // 2. Declare the Attachments (The bridges to the APVTS)
     using ComboBoxAttachment = juce::AudioProcessorValueTreeState::ComboBoxAttachment;
